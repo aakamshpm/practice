@@ -1,0 +1,9 @@
+linters:
+  default: standard
+  enable:
+    - govet
+    - predeclared
+  settings:
+    govet:
+      enable:
+        - shadow
